@@ -70,3 +70,9 @@ python src\evaluate.py
 - Dataset de 2017 et trafic généré en laboratoire.
 - Classes rares mal détectées : pondération des classes ou SMOTE.
 - Pistes : capture en temps réel (Wireshark / CICFlowMeter), conteneurisation Docker.
+
+## Dashboard
+
+![Vue d'ensemble](docs/dashboard.png)
+![Répartition des prédictions](docs/dashboard_repartition.png)
+![Vraies classes vs classes prédites](docs/dashboard_classes.png)
