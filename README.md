@@ -1,6 +1,6 @@
 # 🛡️ NetGuard AI : Système intelligent de détection d'intrusions réseau
 
-Projet IA & Cybersécurité réalisé par [Ton nom], [filière / établissement], [année].
+Projet IA & Cybersécurité réalisé par YAKETE Maguita Dalila Royale, LRSI 3-1 / UCAO, 2026-2027.
 
 ## Problématique
 Comment détecter automatiquement les activités malveillantes dans le trafic réseau à l'aide du Machine Learning ?
@@ -41,7 +41,7 @@ BENIGN, DoS/DDoS, BruteForce, PortScan, Web Attack, Autres (Bot, Infiltration, H
 
 ## Installation (Windows)
 ```powershell
-git clone https://github.com/[TON_PSEUDO]/netguard-ai.git
+git clone https://github.com/yaketemaguita15-web/netguard-ai.git
 cd netguard-ai
 python -m venv .venv
 .venv\Scripts\Activate.ps1
